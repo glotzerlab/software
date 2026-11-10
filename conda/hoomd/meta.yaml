@@ -1,7 +1,7 @@
 {% set name = "hoomd" %}
-{% set version = "7.2.1" %}
+{% set version = "7.2.2" %}
 {% set build = 0 %}
-{% set sha256 = "84d7e88c4cc4767669e28769a801b38f7362a904de987ab116b2fd7747b0641e" %}
+{% set sha256 = "59731ac59ef8ac3b7d9e9f4cb97df5e6d325076e6f1c99d30b7540e01aa5f445" %}
 
 
 package:
